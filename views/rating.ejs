@@ -1,0 +1,168 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Feedback Form</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-cover bg-no-repeat h-screen" style="background-image: url('http://thekitemap.com/images/feedback-img.jpg');">
+
+  <div class="flex items-center justify-center h-full">
+    <div class="bg-gray-700 bg-opacity-40 rounded-lg p-8 w-full max-w-md">
+      <form method="post" action="/create-rating" class="space-y-6" id="form1">
+        
+        <div>
+          <input
+            type="text"
+            name="name"
+            id="name"
+            placeholder="Name"
+            class="w-full p-4 pl-14 text-gray-800 placeholder-gray-400 rounded-md border-2 border-transparent focus:border-blue-500 focus:outline-none focus:bg-white bg-white bg-[url('http://rexkirby.com/kirbyandson/images/name.svg')] bg-no-repeat bg-[length:30px_30px] bg-[left_10px_top_10px]"
+          />
+        </div>
+
+        <div>
+          <input
+            type="email"
+            name="email"
+            id="email"
+            placeholder="Email"
+            class="w-full p-4 pl-14 text-gray-800 placeholder-gray-400 rounded-md border-2 border-transparent focus:border-blue-500 focus:outline-none focus:bg-white bg-white bg-[url('http://rexkirby.com/kirbyandson/images/email.svg')] bg-no-repeat bg-[length:30px_30px] bg-[left_10px_top_10px]"
+          />
+        </div>
+
+        <div>
+          <textarea
+            name="comment"
+            id="comment"
+            placeholder="Comment"
+            class="w-full h-36 p-4 pl-14 text-gray-800 placeholder-gray-400 rounded-md border-2 border-transparent focus:border-blue-500 focus:outline-none focus:bg-white bg-white bg-[url('http://rexkirby.com/kirbyandson/images/comment.svg')] bg-no-repeat bg-[length:30px_30px] bg-[left_10px_top_10px] resize-vertical"
+          ></textarea>
+        </div>
+
+        <div>
+          <input
+            type="submit"
+            value="SEND"
+            id="button-blue"
+            class="w-full bg-blue-500 text-white font-bold py-4 text-lg rounded-md border-4 border-transparent hover:bg-transparent hover:text-blue-500 hover:border-white transition duration-300 cursor-pointer"
+          />
+        </div>
+
+      </form>
+    </div>
+  </div>
+
+</body>
+</html>  -->
+
+
+
+
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Feedback Form</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    /* Custom animations */
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .animate-fadeIn {
+      animation: fadeIn 0.6s ease-out forwards;
+    }
+    /* Input icon styling */
+    .input-icon {
+      background-size: 24px 24px;
+      background-position: 12px center;
+      transition: all 0.3s ease;
+    }
+    .input-icon:focus {
+      background-position: 12px center;
+      background-size: 28px 28px;
+    }
+    /* Submit button hover effect */
+    .submit-btn {
+      position: relative;
+      overflow: hidden;
+    }
+    .submit-btn::after {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: -100%;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);
+      transition: 0.5s;
+    }
+    .submit-btn:hover::after {
+      left: 100%;
+    }
+  </style>
+</head>
+<body class="bg-cover bg-no-repeat bg-center h-screen font-sans" style="background-image: url('http://thekitemap.com/images/feedback-img.jpg');">
+
+  <div class="flex items-center justify-center min-h-screen px-4">
+    <div class="bg-white bg-opacity-95 rounded-2xl p-8 w-full max-w-md shadow-2xl animate-fadeIn">
+      <h2 class="text-3xl font-bold text-gray-800 mb-6 text-center">We Value Your Feedback</h2>
+      <form method="post" action="/create-rating" class="space-y-5" id="form1">
+        
+        <div>
+          <input
+            type="text"
+            name="name"
+            id="name"
+            placeholder="Your Name"
+            class="w-full p-4 pl-12 text-gray-700 placeholder-gray-400 rounded-lg border border-gray-200 focus:border-indigo-500 focus:ring-2 focus:ring-indigo-200 focus:outline-none bg-white input-icon shadow-sm"
+            style="background-image: url('http://rexkirby.com/kirbyandson/images/name.svg');"
+          />
+        </div>
+
+        <div>
+          <input
+            type="email"
+            name="email"
+            id="email"
+            placeholder="Your Email"
+            class="w-full p-4 pl-12 text-gray-700 placeholder-gray-400 rounded-lg border border-gray-200 focus:border-indigo-500 focus:ring-2 focus:ring-indigo-200 focus:outline-none bg-white input-icon shadow-sm"
+            style="background-image: url('http://rexkirby.com/kirbyandson/images/email.svg');"
+          />
+        </div>
+
+        <div>
+          <textarea
+            name="comment"
+            id="comment"
+            placeholder="Your Feedback"
+            class="w-full h-40 p-4 pl-12 text-gray-700 placeholder-gray-400 rounded-lg border border-gray-200 focus:border-indigo-500 focus:ring-2 focus:ring-indigo-200 focus:outline-none bg-white input-icon shadow-sm resize-none"
+            style="background-image: url('http://rexkirby.com/kirbyandson/images/comment.svg');"
+          ></textarea>
+        </div>
+
+        <div>
+          <input
+            type="submit"
+            value="SUBMIT FEEDBACK"
+            id="button-blue"
+            class="w-full bg-indigo-600 text-white font-semibold py-3 px-4 rounded-lg border-0 hover:bg-indigo-700 focus:outline-none focus:ring-2 focus:ring-indigo-300 transition duration-300 cursor-pointer submit-btn shadow-md"
+          />
+        </div>
+
+      </form>
+    </div>
+  </div>
+
+</body>
+</html>

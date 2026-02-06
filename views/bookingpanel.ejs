@@ -1,0 +1,60 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amsterdam Walking Tour</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+        }
+    </style>
+</head>
+<body class="antialiased font-sans min-h-screen">
+
+    
+    <nav class="fixed w-full bg-teal-800 shadow-lg flex items-center justify-between px-4 py-2">
+        <img src="./files/logo.jpg" class="w-16 ml-4 sm:ml-8" alt="Logo" title="FirstFlight Travels">
+        <ul class="flex space-x-4 mr-4">
+                
+            <li><a href="/home" class="text-white text-base sm:text-lg px-4 py-2 rounded hover:bg-white hover:text-black hover:shadow-lg transition duration-300">Home</a></li>
+            <li><a href="/creatingnew" class="text-white text-base sm:text-lg px-4 py-2 rounded hover:bg-white hover:text-black hover:shadow-lg transition duration-300">Create New</a></li>
+        </ul>
+    </nav>
+
+    <!-- Header Section -->
+    <header class="bg-red-600 text-white py-16 shadow-lg">
+        <h1 class="text-4xl md:text-5xl font-extrabold text-center">ExploreEra Bookings</h1>
+        <p class="text-center mt-2 text-lg">People how want to visit.</p>
+    </header>
+
+    <main class="flex-grow container mx-auto px-4 py-10">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            <% booked.forEach(function(elem, index) { %>
+                <div class="card bg-white rounded-xl shadow-md p-6 fade-in" >
+                    <!-- style="animation-delay:<%=index * 0.2 %>" -->
+                    <h1 class="text-2xl font-bold text-red-600 text-center mb-4"><%= elem.name %></h1>
+                    <div class="space-y-3">
+                        <p class="text-lg text-gray-700"><span class="font-semibold text-red-500">To:</span> <%= elem.to %></p>
+                        <p class="text-lg text-gray-700"><span class="font-semibold text-red-500">From:</span> <%= elem.from %></p>
+                        <p class="text-lg text-gray-700"><span class="font-semibold text-red-500">Email:</span> <%= elem.email %></p>
+                        <p class="text-lg text-gray-700"><span class="font-semibold text-red-500">Contact:</span> <%= elem.contact %></p>
+                        <p class="text-lg text-gray-700"><span class="font-semibold text-red-500">Friends:</span> <%= elem.friends %></p>
+                        <p class="text-lg text-gray-700"><span class="font-semibold text-red-500">Adults:</span> <%= elem.adults %></p>
+                        <p class="text-lg text-gray-700"><span class="font-semibold text-red-500">Travel Class:</span> <%= elem.travelClass %></p>
+                        <p class="text-lg text-gray-700"><span class="font-semibold text-red-500">Date:</span> <%= elem.createdAt %></p>
+                    </div>
+                </div>
+            <% }) %>
+        </div>
+    </main>
+
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white text-center py-4 mt-10">
+        <p>&copy; 2025 ExploreEra Tour. All rights reserved.</p>
+    </footer>
+</body>
+</html>

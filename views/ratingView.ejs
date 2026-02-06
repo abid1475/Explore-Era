@@ -1,0 +1,66 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amsterdam Walking Tour</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="antialiased bg-red-100 font-sans">
+
+<a class="text-black-500 h-[15px] bg-red-500 w-[60px] ml-[1150px] rounded-md mb-[-20px]" href="/rating">Rate Now</a>
+    <h1 class="text-5xl font-bold text-center text-red-500 mt-10">Ratings</h1>
+    <%ratings.forEach(function(elem){%>
+  <h4 class="text-3xl font-bolder text-center text-green-500 mt-12">@<%= elem.name%></h4>
+  <p class="text-2xl text-center mt-2"><%=elem.comment%></p>
+        <%})%>
+  
+</body>
+</html> -->
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amsterdam Walking Tour</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+        }
+    </style>
+</head>
+<body class="antialiased font-sans min-h-screen">
+    <!-- Header Section -->
+    <header class="bg-red-600 text-white py-6 shadow-lg">
+        <h1 class="text-4xl md:text-5xl font-extrabold text-center">ExploreEra Ratings</h1>
+        <p class="text-center mt-2 text-lg">See what our explorers say about their experience!</p>
+    </header>
+
+    <!-- Rate Now Button -->
+    <div class="flex justify-end pr-6 mt-4">
+        <a href="/rating" class="bg-red-500 text-white font-semibold py-2 px-4 rounded-lg hover:bg-red-600 transition duration-300">Rate Now</a>
+    </div>
+
+    <!-- Ratings Section -->
+    <main class="max-w-5xl mx-auto py-10 px-4">
+        <div class="grid gap-6 md:grid-cols-2">
+            <% ratings.forEach(function(elem) { %>
+                <div class="bg-white p-6 rounded-xl shadow-md hover:shadow-lg transition duration-300">
+                    <h4 class="text-2xl font-semibold text-green-600 mb-2">@<%= elem.name %></h4>
+                    <p class="text-gray-700 text-lg leading-relaxed">"<%= elem.comment %>"</p>
+                </div>
+            <% }) %>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white text-center py-4 mt-10">
+        <p>&copy; 2025 ExploreEra Tour. All rights reserved.</p>
+    </footer>
+</body>
+</html>

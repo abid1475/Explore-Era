@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ExploreEra</title>
+    <link rel="icon" href="./files/logo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Paytone+One&family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://unpkg.com/boxicons@latest/css/boxicons.min.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+        }
+        .hover\:text-stroke:hover {
+            color: transparent;
+            -webkit-text-stroke: 1px white;
+        }
+        .underline-effect::before {
+            content: "";
+            position: absolute;
+            height: 2px;
+            width: 70px;
+            left: 0;
+            bottom: -7px;
+            background: white;
+        }
+    </style>
+</head>
+<body class="m-0 p-0 box-border scroll-smooth">
+
+<!-- Background Video & Header -->
+<div class="relative w-full h-screen overflow-hidden flex justify-center items-center">
+    <video src="/videos/bgvid.mp4" type="video/mp4" autoplay muted loop class="absolute top-0 left-0 object-cover w-full h-full pointer-events-none"></video>
+    
+    <!-- Header -->
+    <div class="relative z-10 w-full h-screen bg-gradient-to-b from-black/30 to-black/30" id="home">
+        <nav class="fixed w-full bg-teal-800 shadow-lg flex items-center justify-between px-4 py-2">
+            <img src="./files/logo.jpg" class="w-16 ml-4 sm:ml-8" alt="Logo" title="FirstFlight Travels">
+            <ul class="flex space-x-4 mr-4">
+
+                <!-- <li><a href="#home" class="text-white text-base sm:text-lg px-4 py-2 rounded hover:bg-white hover:text-black hover:shadow-lg transition duration-300">Home</a></li> -->
+                <li><a href="#locations" class="text-white text-base sm:text-lg px-4 py-2 rounded hover:bg-white hover:text-black hover:shadow-lg transition duration-300">Locations</a></li>
+                <li><a href="" class="text-white text-base sm:text-lg px-4 py-2 rounded hover:bg-white hover:text-black hover:shadow-lg transition duration-300">Contact Us</a></li>
+                <li><a href="/register" class="text-white text-base sm:text-lg px-4 py-2 rounded hover:bg-white hover:text-black hover:shadow-lg transition duration-300">Registration</a></li>
+            </ul>
+        </nav>
+ 
+        <div class="text-center mt-48 text-white">
+            <h1 class="text-4xl sm:text-6xl md:text-8xl font-bold hover:text-stroke transition duration-300">ExploreEra TRAVELS</h1>
+            <p class="text-lg sm:text-xl md:text-2xl mt-4">Plan your trip with us and travel around the pakistan with the most affordable packages!</p>
+            <a href="/register" class="inline-block mt-8 text-lg sm:text-xl px-6 py-3 bg-white text-teal-800 rounded-full hover:bg-teal-800 hover:text-white hover:shadow-lg hover:scale-110 transition duration-300">Register Now!</a>
+        </div>
+    </div>
+</div>
+
+
+
+<%newDet.forEach(function(item){  %>
+
+
+    <div class="flex items-center justify-center min-h-screen px-[-20px]">
+        <div class="w-full max-w-md sm:max-w-lg md:max-w-2xl">
+            <div class="bg-white shadow-xl rounded-lg overflow-hidden flex flex-col md:flex-row">
+                <div>
+        
+          <img 
+  class="h-56 sm:h-64 md:h-full md:w-56 object-cover object-bottom rounded-t-lg md:rounded-t-none md:rounded-l-lg"
+  src="/images/uploads/<%=item.image%>"
+  alt="Amsterdam Walking Tour"
+/>
+</div>
+                <div class="flex-1">
+                    <div class="py-2 smd:p-6">
+                        <h2 class="text-xl md:text-2xl font-bold text-gray-900"><%=item.title%></h2>
+                        <p class="text-gray-600 md:text-lg mt-2"><%=item.description%></p>
+                    </div>
+                    <div class="p-4 md:p-6 bg-gray-50">
+                        <div class="flex flex-col sm:flex-row sm:justify-between sm:items-center">
+                            <div>
+                                <div class="text-lg text-gray-700">
+                                    <span class="font-bold text-gray-900"><%=item.persons%></span> persons*
+                                
+                                </div>
+                                <div class="flex items-center mt-2">
+                                    <div class="flex space-x-1">
+                                        <svg class="w-4 h-4 fill-current text-green-600" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 14 14">
+                                            <path d="M6.43 12l-2.36 1.64a1 1 0 0 1-1.53-1.11l.83-2.75a1 1 0 0 0-.35-1.09L.73 6.96a1 1 0 0 1 .59-1.8l2.87-.06a1 1 0 0 0 .92-.67l.95-2.71a1 1 0 0 1 1.88 0l.95 2.71c.13.4.5.66.92.67l2.87.06a1 1 0 0 1 .59 1.8l-2.3 1.73a1 1 0 0 0-.34 1.09l.83 2.75a1 1 0 0 1-1.53 1.1L7.57 12a1 1 0 0 0-1.14 0z" />
+                                        </svg>
+                                        <svg class="w-4 h-4 fill-current text-green-600" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 14 14">
+                                            <path d="M6.43 12l-2.36 1.64a1 1 0 0 1-1.53-1.11l.83-2.75a1 1 0 0 0-.35-1.09L.73 6.96a1 1 0 0 1 .59-1.8l2.87-.06a1 1 0 0 0 .92-.67l.95-2.71a1 1 0 0 1 1.88 0l.95 2.71c.13.4.5.66.92.67l2.87.06a1 1 0 0 1 .59 1.8l-2.3 1.73a1 1 0 0 0-.34 1.09l.83 2.75a1 1 0 0 1-1.53 1.1L7.57 12a1 1 0 0 0-1.14 0z" />
+                                        </svg>
+                                        <svg class="w-4 h-4 fill-current text-green-600" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 14 14">
+                                            <path d="M6.43 12l-2.36 1.64a1 1 0 0 1-1.53-1.11l.83-2.75a1 1 0 0 0-.35-1.09L.73 6.96a1 1 0 0 1 .59-1.8l2.87-.06a1 1 0 0 0 .92-.67l.95-2.71a1 1 0 0 1 1.88 0l.95 2.71c.13.4.5.66.92.67l2.87.06a1 1 0 0 1 .59 1.8l-2.3 1.73a1 1 0 0 0-.34 1.09l.83 2.75a1 1 0 0 1-1.53 1.1L7.57 12a1 1 0 0 0-1.14 0z" />
+                                        </svg>
+                                        <svg class="w-4 h-4 fill-current text-green-600" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 14 14">
+                                            <path d="M6.43 12l-2.36 1.64a1 1 0 0 1-1.53-1.11l.83-2.75a1 1 0 0 0-.35-1.09L.73 6.96a1 1 0 0 1 .59-1.8l2.87-.06a1 1 0 0 0 .92-.67l.95-2.71a1 1 0 0 1 1.88 0l.95 2.71c.13.4.5.66.92.67l2.87.06a1 1 0 0 1 .59 1.8l-2.3 1.73a1 1 0 0 0-.34 1.09l.83 2.75a1 1 0 0 1-1.53 1.1L7.57 12a1 1 0 0 0-1.14 0z" />
+                                        </svg>
+                                        <svg class="w-4 h-4 fill-current text-green-600" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 14 14">
+                                            <path d="M6.43 12l-2.36 1.64a1 1 0 0 1-1.53-1.11l.83-2.75a1 1 0 0 0-.35-1.09L.73 6.96a1 1 0 0 1 .59-1.8l2.87-.06a1 1 0 0 0 .92-.67l.95-2.71a1 1 0 0 1 1.88 0l.95 2.71c.13.4.5.66.92.67l2.87.06a1 1 0 0 1 .59 1.8l-2.3 1.73a1 1 0 0 0-.34 1.09l.83 2.75a1 1 0 0 1-1.53 1.1L7.57 12a1 1 0 0 0-1.14 0z" />
+                                        </svg>
+                                    </div>
+                                    <!-- <div class="text-gray-600 ml-2 text-sm md:text-base"><a href="/ratingview"><%=rating.length%> reviews</a></div> -->
+                                </div>
+                            </div>
+                            <a href="/booking" class="mt-4 sm:mt-0 py-2 px-5 md:py-3 md:px-6 bg-indigo-700 hover:bg-indigo-600 font-bold text-white md:text-lg rounded-lg shadow-md transition-colors duration-200">
+                                Book now
+                            </a>
+                        </div>
+                        <div class="mt-3 text-gray-600 text-sm md:text-base">RS: <%=item.price%></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+<%})%>
+
+
+
+<!-- Locations -->
+<section class="py-16" id="locations">
+    <div class="text-center">
+        <h2 class="text-3xl sm:text-4xl font-bold">Locations</h2>
+    </div>
+    <div class="flex flex-wrap justify-center gap-6 mt-8 px-4">
+        <a href="" target="_blank" class="relative w-full sm:w-80 h-[500px] brightness-95 hover:brightness-125 hover:scale-105 transition duration-300">
+            <img src="/images/Lahore1.jpeg" alt="" class="w-full h-full object-cover rounded-3xl">
+            <h5 class="absolute bottom-24 left-4 text-white text-2xl font-medium">Lahore</h5>
+            <p class="absolute bottom-10 left-4 text-white text-xl">Famous for its Mughal architecture</p>
+        </a>
+        <a href="" target="_blank" class="relative w-full sm:w-80 h-[500px] brightness-95 hover:brightness-125 hover:scale-105 transition duration-300">
+            <img src="/images/islambad.jpg" alt="" class="w-full h-full object-cover rounded-3xl">
+            <h5 class="absolute bottom-24 left-4 text-white text-2xl font-medium">Islamabad</h5>
+            <p class="absolute bottom-10 left-4 text-white text-xl">Shakarparian Park, Lake View Park</p>
+        </a>
+        <a href="" target="_blank" class="relative w-full sm:w-80 h-[500px] brightness-95 hover:brightness-125 hover:scale-105 transition duration-300">
+            <img src="/images/skardu.webp" alt="" class="w-full h-full object-cover rounded-3xl">
+            <h5 class="absolute bottom-24 left-4 text-white text-2xl font-medium">Skardu</h5>
+            <p class="absolute bottom-10 left-4 text-white text-xl">Mountains, lakes aur valleys</p>
+        </a>
+        <a href="" target="_blank" class="relative w-full sm:w-80 h-[500px] brightness-95 hover:brightness-125 hover:scale-105 transition duration-300">
+            <img src="/images/Hunza.jpg" alt="" class="w-full h-full object-cover rounded-3xl">
+            <h5 class="absolute bottom-24 left-4 text-white text-2xl font-medium">Hunza</h5>
+            <p class="absolute bottom-10 left-4 text-white text-xl">Snow-capped peaks aur valleys</p>
+        </a>
+        <a href="" target="_blank" class="relative w-full sm:w-80 h-[500px] brightness-95 hover:brightness-125 hover:scale-105 transition duration-300">
+            <img src="/images/Murree.jpg" alt="" class="w-full h-full object-cover rounded-3xl">
+            <h5 class="absolute bottom-24 left-4 text-white text-2xl font-medium">Murree</h5>
+            <p class="absolute bottom-10 left-4 text-white text-xl">Hill station,tourism ke liye famous</p>
+        </a>
+        <a href="" target="_blank" class="relative w-full sm:w-80 h-[500px] brightness-95 hover:brightness-125 hover:scale-105 transition duration-300">
+            <img src="/images/swat.jpg" alt="" class="w-full h-full object-cover rounded-3xl">
+            <h5 class="absolute bottom-24 left-4 text-white text-2xl font-medium">Swat</h5>
+            <p class="absolute bottom-10 left-4 text-white text-xl">Switzerland of the East</p>
+        </a>
+        <a href="" target="_blank" class="relative w-full sm:w-80 h-[500px] brightness-95 hover:brightness-125 hover:scale-105 transition duration-300">
+            <img src="/images/gilgit.jpg" alt="" class="w-full h-full object-cover rounded-3xl">
+            <h5 class="absolute bottom-24 left-4 text-white text-2xl font-medium">Gilgit</h5>
+            <p class="absolute bottom-10 left-4 text-white text-xl">Mountain beauty ke liye known</p>
+        </a>
+        <a href="" target="_blank" class="relative w-full sm:w-80 h-[500px] brightness-95 hover:brightness-125 hover:scale-105 transition duration-300">
+            <img src="/images/chitral.webp" alt="" class="w-full h-full object-cover rounded-3xl">
+            <h5 class="absolute bottom-24 left-4 text-white text-2xl font-medium">Chitral</h5>
+            <p class="absolute bottom-10 left-4 text-white text-xl">Kalash valley aur Tirich Mir mountain</p>
+        </a>
+    </div>
+</section>
+
+<!-- Newsletter -->
+<section class="flex flex-wrap items-center justify-around py-16 px-4">
+    <div class="text-center sm:text-left">
+        <h2 class="text-3xl sm:text-4xl font-bold">Newsletter</h2>
+        <p class="text-lg sm:text-xl text-gray-600 mt-2">Subscribe to get offers and latest<br>updates every week!</p>
+    </div>
+    <div class="mt-8 w-full max-w-md relative">
+        <input type="email" name="emailid" placeholder="E-mail" required class="w-full text-lg px-8 py-5 rounded-full shadow-lg focus:outline-none">
+        <input type="submit" value="Subscribe" class="absolute right-2 top-2 px-6 py-3 bg-teal-800 text-white rounded-full hover:bg-white hover:text-teal-800 hover:border-2 hover:border-teal-800 transition duration-300">
+    </div>
+</section>
+
+<!-- Footer -->
+<section class="bg-teal-800 py-8">
+    <div class="flex flex-wrap justify-around px-4">
+        <div class="mt-8">
+            <h4 class="text-xl font-semibold text-white relative underline-effect">Quick Links</h4>
+            <ul class="mt-8 space-y-4">
+                <li><a href="/register" class="text-gray-300 text-lg hover:text-white hover:translate-x-2 transition duration-300">Register</a></li>
+                <li><a href="#locations" class="text-gray-300 text-lg hover:text-white hover:translate-x-2 transition duration-300">Locations</a></li>
+                <li><a href="./contact.html" class="text-gray-300 text-lg hover:text-white hover:translate-x-2 transition duration-300">Contact Us</a></li>
+            </ul>
+        </div>
+        <div class="mt-8">
+            <h4 class="text-xl font-semibold text-white relative underline-effect">Connect</h4>
+            <div class="flex flex-wrap gap-2 mt-8">
+                <a href="" target="_blank" class="w-10 h-10 flex items-center justify-center bg-white text-teal-800 rounded-full hover:scale-110 transition duration-300"><i class='bx bxl-facebook'></i></a>
+                <a href="" target="_blank" class="w-10 h-10 flex items-center justify-center bg-white text-teal-800 rounded-full hover:scale-110 transition duration-300"><i class='bx bxl-instagram'></i></a>
+                <a href="" target="_blank" class="w-10 h-10 flex items-center justify-center bg-white text-teal-800 rounded-full hover:scale-110 transition duration-300"><i class='bx bxl-twitter'></i></a>
+                <a href="" target="_blank" class="w-10 h-10 flex items-center justify-center bg-white text-teal-800 rounded-full hover:scale-110 transition duration-300"><i class='bx bxl-linkedin'></i></a>
+                <a href="" target="_blank" class="w-10 h-10 flex items-center justify-center bg-white text-teal-800 rounded-full hover:scale-110 transition duration-300"><i class='bx bxl-youtube'></i></a>
+                <a href="" target="_blank" class="w-10 h-10 flex items-center justify-center bg-white text-teal-800 rounded-full hover:scale-110 transition duration-300"><i class='bx bxl-wordpress'></i></a>
+                <a href="" target="_blank" class="w-10 h-10 flex items-center justify-center bg-white text-teal-800 rounded-full hover:scale-110 transition duration-300"><i class='bx bxl-github'></i></a>
+            </div>
+        </div>
+    </div>
+    <div class="text-center mt-12 pb-4">
+        <p class="text-white text-sm">Copyright © 2022 ExploreEra Travels All Rights Reserved.</p>
+    </div>
+</section>
+</body>
+</html>

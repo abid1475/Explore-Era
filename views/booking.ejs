@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Booking Forms</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gradient-to-r from-teal-500 via-blue-500 to-indigo-600 min-h-screen">
+    <div id="wrapper" class="w-full max-w-lg mx-auto px-4 sm:px-6 lg:px-8 py-6">
+        <h1 class="text-center py-4 text-white font-normal text-2xl sm:text-3xl">Travel Booking Forms</h1>
+        <section class="w-full p-5 bg-white rounded-lg shadow-lg">
+            <h2 class="text-center font-light text-xl sm:text-2xl mt-4">ExploreEra</h2>
+            <form action="/book" method="post" class="space-y-4">
+                <div>
+                    <label for="name" class="block py-2 text-sm sm:text-base">Name</label>
+                    <input name="name" placeholder="Your Name" class="w-full p-2 border rounded-md text-sm sm:text-base" type="text" id="name">
+                </div>
+                <div>
+                    <label for="email" class="block py-2 text-sm sm:text-base">Email</label>
+                    <input name="email" placeholder="ex: yourmail@gmail.com" class="w-full p-2 border rounded-md text-sm sm:text-base" type="text" id="email">
+                </div>
+                <div>
+                    <label for="contact" class="block py-2 text-sm sm:text-base">Contact</label>
+                    <input name="contact" class="w-full p-2 border rounded-md text-sm sm:text-base" type="number" id="contact">
+                </div>
+                <div class="flex flex-col sm:flex-row sm:space-x-4 space-y-4 sm:space-y-0">
+                    <div class="w-full sm:w-1/2">
+                        <label for="from" class="block py-2 text-sm sm:text-base">From*</label>
+                        <input name="from" placeholder="Lahore" type="text" class="w-full p-2 border rounded-md text-sm sm:text-base" id="from">
+                    </div>
+                    <div class="w-full sm:w-1/2">
+                        <label for="to" class="block py-2 text-sm sm:text-base">To*</label>
+                        <input name="to" placeholder="Murre" type="text" class="w-full p-2 border rounded-md text-sm sm:text-base" id="to">
+                    </div> 
+                </div>
+                <div class="flex flex-col sm:flex-row sm:space-x-4 space-y-4 sm:space-y-0">
+                    <div class="w-full sm:w-1/2">
+                        <label for="adults" class="block py-2 text-sm sm:text-base">Adults(3 or less then 3)</label>
+                        <input name="adults" placeholder="01" type="text" class="w-full p-2 border rounded-md text-sm sm:text-base" id="adults">
+                    </div>
+                    <div class="w-full sm:w-1/2">
+                        <label for="friends" class="block py-2 text-sm sm:text-base">Friends(5 or less then 5)</label>
+                        <input name="friends" placeholder="01" type="text" class="w-full p-2 border rounded-md text-sm sm:text-base" id="friends">
+                    </div>
+                </div>
+                <div>
+                    <label for="class" class="block py-2 text-sm sm:text-base">Travel Class*</label>
+                    <input name="travelClass" placeholder="Economy class" class="w-full p-2 border rounded-md text-sm sm:text-base" type="text" id="class">
+                </div>
+                <div class="flex flex-col sm:flex-row sm:space-x-4 space-y-4 sm:space-y-0">
+                    <div class="w-full sm:w-1/2">
+                        <label for="depart" class="block py-2 text-sm sm:text-base">Departure On*</label>
+                        <input name="departureDate" type="date" class="w-full p-2 border rounded-md text-sm sm:text-base" id="depart">
+                    </div>
+
+                </div>
+                <button class="bg-blue-400 hover:bg-blue-500 text-white h-12 w-full sm:w-[125px] mt-4 ml-[135px] rounded-md transition-colors">Book Now</button>
+            </form>
+        </section>
+    </div>
+</body>
+</html>
